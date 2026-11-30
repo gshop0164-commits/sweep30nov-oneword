@@ -12,6 +12,13 @@ import { mkdirSync, writeFileSync } from "node:fs";
 
 const WORD = "Launch";
 
+// The gate allows 1–20 characters, a single word with no spaces and not
+// only white space. Refuse to write anything that would fail it, so a
+// future edit to WORD can never silently produce an invalid entry.
+if (!/^\S{1,20}$/.test(WORD)) {
+  throw new Error(`Entry word ${JSON.stringify(WORD)} fails the gate: must be 1-20 non-space characters`);
+}
+
 mkdirSync("/output", { recursive: true });
 writeFileSync("/output/entry.txt", WORD, "utf8");
 console.log(`Wrote entry: ${WORD}`);
