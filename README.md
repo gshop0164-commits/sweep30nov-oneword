@@ -1,8 +1,8 @@
 # One Word for Monday — "Launch"
 
-![One Word for Monday](https://make.fun/badge/u-jackxyz72-one-word-for-monday-b652034d.svg)
-![Rank](https://make.fun/badge/u-jackxyz72-one-word-for-monday-b652034d/gshop0164-commits/sweep30nov-oneword/rank.svg)
-![Reward](https://make.fun/badge/u-jackxyz72-one-word-for-monday-b652034d/gshop0164-commits/sweep30nov-oneword/reward.svg)
+[![One Word for Monday](https://make.fun/badge/u-jackxyz72-one-word-for-monday-b652034d.svg)](https://make.fun/competitions/u-jackxyz72-one-word-for-monday-b652034d)
+[![Rank](https://make.fun/badge/u-jackxyz72-one-word-for-monday-b652034d.svg)](https://make.fun/competitions/u-jackxyz72-one-word-for-monday-b652034d)
+[![Reward](https://make.fun/badge/u-jackxyz72-one-word-for-monday-b652034d.svg)](https://make.fun/competitions/u-jackxyz72-one-word-for-monday-b652034d)
 
 A one-word replacement for Monday: **Launch**.
 
